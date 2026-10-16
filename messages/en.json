@@ -1,8 +1,115 @@
 {
-  "hero": {
-    "title": "Build amazing experiences",
-    "subtitle": "A modern, fast, multilingual landing page built with Next.js.",
-    "cta": "Get started",
-    "learn": "Learn more"
+
+  
+"hero": {
+  "title": "Precision across languages. Context across borders.",
+  "subtitle": "Technical translation, revision, localization and audiovisual language services in English, Portuguese and Spanish.",
+  "cta": "Request a quote",
+  "learn": "Explore services"
+},
+
+"about": {
+  "title": "About Us",
+  "description": "GoodSpot connects people, ideas and cultures through specialized language solutions.",
+  "missionTitle": "Our Mission",
+  "mission": "To facilitate communication across languages with precision, cultural awareness and a commitment to quality.",
+  "visionTitle": "Our Vision",
+  "vision": "To become a trusted reference in language solutions that connect people and organizations worldwide.",
+  "valuesTitle": "Our Values",
+  "values": "Quality, confidentiality, transparency, cultural respect, innovation and commitment to our clients."
+},
+
+
+"terms": {
+  "title": "Terms of Service",
+  "intro": "Preliminary information about the use of GoodSpot services.",
+  "servicesTitle": "1. Services",
+  "servicesDescription": "GoodSpot provides language services including translation, revision, localization and audiovisual solutions.",
+  "quotesTitle": "2. Quotes",
+  "quotesDescription": "Quote requests are reviewed individually based on scope, complexity and deadlines.",
+  "filesTitle": "3. Uploaded Files",
+  "filesDescription": "Uploaded files are used to assess requests and deliver contracted services under the applicable conditions.",
+  "privacyTitle": "4. Privacy",
+  "privacyDescription": "Personal data processing must comply with GoodSpot's Privacy Policy and applicable laws."
+},
+
+"services": {
+  "label": "Our Services",
+  "title": "Language solutions for a connected world.",
+  "description": "Accurate, culturally aware and industry-focused language services for global organizations.",
+  "learnMore": "Learn more",
+  "translation": {
+    "title": "Translation",
+    "subtitle": "Technical · Academic · Legal · Corporate",
+    "description": "Accurate, context-aware translations that respect terminology, intent and target audience."
+  },
+  "revision": {
+    "title": "Revision & Localization",
+    "subtitle": "Clarity · Consistency · Cultural Fit",
+    "description": "Refinement and localization to ensure natural, precise and effective communication."
+  },
+  "audiovisual": {
+    "title": "Audiovisual",
+    "subtitle": "Subtitling · Transcription · Accessibility",
+    "description": "Subtitling and transcription with timing, readability and platform requirements in mind."
+  },
+  "tags": {
+    "manuals": "Manuals & SOPs",
+    "academic": "Academic",
+    "contracts": "Contracts",
+    "reports": "Reports",
+    "proofreading": "Proofreading",
+    "terminology": "Terminology",
+    "localization": "Localization",
+    "qa": "QA",
+    "subtitles": "SRT / VTT",
+    "transcription": "Transcription",
+    "burnedIn": "Burned-in",
+    "accessibility": "Accessibility"
   }
+}, 
+
+"languages": {
+  "label": "Working Languages",
+  "title": "Bridging markets. Connecting people.",
+  "description": "We work across English, Portuguese and Spanish, helping you communicate with confidence in global markets.",
+  "en": "English",
+  "pt": "Portuguese",
+  "es": "Spanish",
+  "footer": "Communication without borders"
+},
+"quote": {
+  "label": "Get Started",
+  "title": "Request a customized quote.",
+  "subtitle": "Tell us about your project and our team will prepare a proposal tailored to your needs.",
+  "formTitle": "Project details",
+  "name": "Name",
+  "email": "Email",
+  "company": "Company",
+  "languagePair": "Language pair",
+  "service": "Service type",
+  "deadline": "Deadline",
+  "description": "Project brief",
+  "select": "Select an option",
+  "translation": "Translation",
+  "revision": "Revision & Localization",
+  "audiovisual": "Audiovisual",
+  "upload": "Drag and drop files here or click to browse",
+  "submit": "Request Quote",
+  "sending": "Sending...",
+  "invalidField": "Please check this field.",
+  "invalidFiles": "Invalid files. Check file type, quantity and size.",
+  "captchaRequired": "Complete the security verification.",
+  "success": "Your request was received successfully.",
+  "error": "Unable to submit. Please try again.",
+  "fastTitle": "Fast response",
+  "fastText": "Receive a proposal for your project.",
+  "tailoredTitle": "Tailored to your needs",
+  "tailoredText": "Solutions adapted to your requirements.",
+  "secureTitle": "Confidential handling",
+  "secureText": "We handle your documents with care and security."
+}
+
+
+  
 }

@@ -1,8 +1,114 @@
 {
-  "hero": {
-    "title": "Crea experiencias increíbles",
-    "subtitle": "Una landing page moderna, rápida y multilingüe construida con Next.js.",
-    "cta": "Comenzar ahora",
-    "learn": "Aprender más"
+
+  
+"hero": {
+  "title": "Precisión entre idiomas. Contexto más allá de las fronteras.",
+  "subtitle": "Traducción técnica, revisión, localización y servicios lingüísticos audiovisuales en español, portugués e inglés.",
+  "cta": "Solicitar presupuesto",
+  "learn": "Explorar servicios"
+},
+
+"about": {
+  "title": "Quiénes somos",
+  "description": "GoodSpot conecta personas, ideas y culturas mediante soluciones lingüísticas especializadas.",
+  "missionTitle": "Nuestra misión",
+  "mission": "Facilitar la comunicación entre idiomas con precisión, sensibilidad cultural y compromiso con la calidad.",
+  "visionTitle": "Nuestra visión",
+  "vision": "Ser un referente en soluciones lingüísticas que conectan personas y organizaciones en todo el mundo.",
+  "valuesTitle": "Nuestros valores",
+  "values": "Calidad, confidencialidad, transparencia, respeto cultural, innovación y compromiso con nuestros clientes."
+},
+
+
+"terms": {
+  "title": "Términos de Servicio",
+  "intro": "Información preliminar sobre el uso de los servicios de GoodSpot.",
+  "servicesTitle": "1. Servicios",
+  "servicesDescription": "GoodSpot ofrece servicios lingüísticos, incluyendo traducción, revisión, localización y soluciones audiovisuales.",
+  "quotesTitle": "2. Presupuestos",
+  "quotesDescription": "Las solicitudes de presupuesto se evalúan individualmente según el alcance, la complejidad y los plazos.",
+  "filesTitle": "3. Archivos enviados",
+  "filesDescription": "Los archivos enviados se utilizan para evaluar solicitudes y prestar los servicios contratados según las condiciones aplicables.",
+  "privacyTitle": "4. Privacidad",
+  "privacyDescription": "El tratamiento de datos personales deberá cumplir con la Política de Privacidad de GoodSpot y la legislación aplicable."
+},
+
+"services": {
+  "label": "Our Services",
+  "title": "Language solutions for a connected world.",
+  "description": "Accurate, culturally aware and industry-focused language services for global organizations.",
+  "learnMore": "Learn more",
+  "translation": {
+    "title": "Translation",
+    "subtitle": "Technical · Academic · Legal · Corporate",
+    "description": "Accurate, context-aware translations that respect terminology, intent and target audience."
+  },
+  "revision": {
+    "title": "Revision & Localization",
+    "subtitle": "Clarity · Consistency · Cultural Fit",
+    "description": "Refinement and localization to ensure natural, precise and effective communication."
+  },
+  "audiovisual": {
+    "title": "Audiovisual",
+    "subtitle": "Subtitling · Transcription · Accessibility",
+    "description": "Subtitling and transcription with timing, readability and platform requirements in mind."
+  },
+  "tags": {
+    "manuals": "Manuals & SOPs",
+    "academic": "Academic",
+    "contracts": "Contracts",
+    "reports": "Reports",
+    "proofreading": "Proofreading",
+    "terminology": "Terminology",
+    "localization": "Localization",
+    "qa": "QA",
+    "subtitles": "SRT / VTT",
+    "transcription": "Transcription",
+    "burnedIn": "Burned-in",
+    "accessibility": "Accessibility"
   }
+},
+
+"languages": {
+  "label": "Idiomas de trabajo",
+  "title": "Conectando mercados. Acercando personas.",
+  "description": "Trabajamos con inglés, portugués y español para ayudarte a comunicarte con confianza en mercados globales.",
+  "en": "Inglés",
+  "pt": "Portugués",
+  "es": "Español",
+  "footer": "Comunicación sin fronteras"
+},
+"quote": {
+  "label": "Comienza ahora",
+  "title": "Solicita un presupuesto personalizado.",
+  "subtitle": "Cuéntanos sobre tu proyecto y nuestro equipo preparará una propuesta adaptada a tus necesidades.",
+  "formTitle": "Detalles del proyecto",
+  "name": "Nombre",
+  "email": "Correo electrónico",
+  "company": "Empresa",
+  "languagePair": "Par de idiomas",
+  "service": "Tipo de servicio",
+  "deadline": "Fecha límite",
+  "description": "Descripción del proyecto",
+  "select": "Selecciona una opción",
+  "translation": "Traducción",
+  "revision": "Revisión y localización",
+  "audiovisual": "Audiovisual",
+  "upload": "Arrastra archivos aquí o haz clic para seleccionarlos",
+  "submit": "Solicitar presupuesto",
+  "sending": "Enviando...",
+  "invalidField": "Revisa este campo.",
+  "invalidFiles": "Archivos no válidos. Comprueba el formato, cantidad y tamaño.",
+  "captchaRequired": "Completa la verificación de seguridad.",
+  "success": "Solicitud recibida correctamente.",
+  "error": "No se pudo enviar. Inténtalo de nuevo.",
+  "fastTitle": "Respuesta rápida",
+  "fastText": "Recibe una propuesta para tu proyecto.",
+  "tailoredTitle": "Soluciones personalizadas",
+  "tailoredText": "Servicios adaptados a tus necesidades.",
+  "secureTitle": "Confidencialidad",
+  "secureText": "Tratamos tus documentos con cuidado y seguridad."
+}
+
+
 }

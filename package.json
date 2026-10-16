@@ -9,14 +9,18 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.9.1",
+    "@marsidev/react-turnstile": "^1.6.2",
     "@supabase/supabase-js": "^2.99.0",
+    "lucide-react": "^1.57.0",
     "next": "16.1.6",
     "next-intl": "^4.8.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-dropzone": "^15.0.0",
     "react-google-recaptcha-v3": "^1.11.0",
-    "react-hook-form": "^7.71.2"
+    "react-hook-form": "^7.71.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

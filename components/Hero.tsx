@@ -1,45 +1,52 @@
-import {useTranslations} from 'next-intl';
-import Image from 'next/image';
+
+import { useTranslations } from "next-intl";
+import Link from "next/link";
 
 export default function Hero() {
-  const t = useTranslations('hero');
+  const t = useTranslations("hero");
 
   return (
-    <section className="py-24 px-6 bg-gradient-to-b from-white to-gray-50">
-      <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <section
+      className="relative isolate flex min-h-[560px] items-center overflow-hidden bg-[#030b15] bg-cover bg-center text-white"
+      style={{
+        backgroundImage: "url('/fundo.jpeg')"
+      }}
+    >
+      {/* Overlay para melhorar a leitura */}
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#030b15] via-[#030b15]/95 to-[#030b15]/20" />
 
-        {/* TEXT */}
-        <div>
-          <h1 className="text-5xl font-bold text-gray-900 leading-tight">
-            {t('title')}
+      <div className="mx-auto w-full max-w-7xl px-6 py-24 lg:px-12">
+        <div className="max-w-2xl">
+
+          <span className="text-xs font-semibold uppercase tracking-[0.3em] text-sky-300">
+            GOODSPOT — MORE THAN WORDS
+          </span>
+
+          <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight md:text-6xl">
+            {t("title")}
           </h1>
 
-          <p className="mt-6 text-lg text-gray-600">
-            {t('subtitle')}
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+            {t("subtitle")}
           </p>
 
-          <div className="mt-8 flex gap-4">
-            <button className="px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition">
-              {t('cta')}
-            </button>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link
+              href="#contact"
+              className="rounded-lg bg-gradient-to-r from-sky-700 to-sky-500 px-7 py-4 font-medium text-white shadow-lg shadow-sky-950/30 transition hover:from-sky-600 hover:to-sky-400"
+            >
+              {t("cta")} →
+            </Link>
 
-            <button className="px-6 py-3 border border-gray-300 rounded-xl hover:bg-gray-100 transition">
-              {t('learn')}
-            </button>
+            <Link
+              href="#services"
+              className="rounded-lg border border-sky-400/50 px-7 py-4 font-medium text-white transition hover:bg-white/10"
+            >
+              {t("learn")} →
+            </Link>
           </div>
-        </div>
 
-        {/* IMAGE */}
-        <div className="flex justify-center">
-          <Image
-            src="/hero-image.jpg"
-            alt="Hero illustration"
-            width={500}
-            height={400}
-            className="rounded-xl shadow-lg"
-          />
         </div>
-
       </div>
     </section>
   );
