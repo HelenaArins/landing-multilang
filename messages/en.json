@@ -107,9 +107,21 @@
   "tailoredTitle": "Tailored to your needs",
   "tailoredText": "Solutions adapted to your requirements.",
   "secureTitle": "Confidential handling",
-  "secureText": "We handle your documents with care and security."
+  "secureText": "We handle your documents with care and security.",
+	"confirmationTitle": "Request submitted successfully!",
+	"confirmationDescription": "We have received your quote request. Our team will review the details and contact you by email.",
+	"referenceNumber": "Reference number",
+	"newRequest": "Submit another request",
+  "attachedFiles": "Attached files",
+	"removeFile": "Remove file",
+	"maxFiles": "You can attach up to 3 files.",
+	"duplicateFile": "This file has already been attached.",
+	"invalidAttachmentContent": "One of the attached files does not match its declared format. Please check your files and try again.",
+	"invalidAttachmentType": "Invalid file. Use PDF, DOCX or TXT, up to 10 MB per file.",
+	"invalidAttachments": "You can attach up to 3 valid files.",
+	"invalidCaptcha": "Security verification failed. Please complete the CAPTCHA and try again.",
+	"requestConflict": "This request has already been submitted or contains different information. Please review it before trying again.",
+  "requestTooLarge": "The total request size exceeds the 32 MB limit. Reduce the attachments and try again."
 }
-
-
   
 }

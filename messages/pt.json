@@ -107,10 +107,23 @@
   "tailoredTitle": "Soluções personalizadas",
   "tailoredText": "Serviços adaptados às suas necessidades.",
   "secureTitle": "Confidencialidade",
-  "secureText": "Tratamos seus documentos com cuidado e segurança."
-}
+  "secureText": "Tratamos seus documentos com cuidado e segurança.",
+	"confirmationTitle": "Solicitação enviada com sucesso!",
+	"confirmationDescription": "Recebemos seu pedido de orçamento. Nossa equipe analisará as informações e entrará em contato pelo e-mail informado.",
+	"referenceNumber": "Número de referência",
+	"newRequest": "Enviar nova solicitação",
+  	"attachedFiles": "Arquivos anexados",
+	"removeFile": "Remover arquivo",
+	"maxFiles": "Você pode anexar no máximo 3 arquivos.",
+	"duplicateFile": "Este arquivo já foi anexado.",
+	"invalidAttachmentContent": "Um dos arquivos anexados não corresponde ao formato informado. Verifique os arquivos e tente novamente.",
+	"invalidAttachmentType": "Arquivo inválido. Utilize PDF, DOCX ou TXT, com até 10 MB por arquivo.",
+	"invalidAttachments": "Você pode anexar no máximo 3 arquivos válidos.",
+	"invalidCaptcha": "A verificação de segurança falhou. Confirme o CAPTCHA e tente novamente.",
+	"requestConflict": "Esta solicitação já foi enviada ou contém informações diferentes. Verifique os dados antes de tentar novamente.",
+  "requestTooLarge": "O tamanho total da solicitação excede o limite de 32 MB. Reduza os anexos e tente novamente."
+	}
 
-
-  
+ 
 
 }
