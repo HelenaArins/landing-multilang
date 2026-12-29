@@ -1,130 +1,236 @@
 {
-
-  
-"hero": {
-  "title": "Precisión entre idiomas. Contexto más allá de las fronteras.",
-  "subtitle": "Traducción técnica, revisión, localización y servicios lingüísticos audiovisuales en español, portugués e inglés.",
-  "cta": "Solicitar presupuesto",
-  "learn": "Explorar servicios"
-},
-
-"about": {
-  "title": "Quiénes somos",
-  "description": "GoodSpot conecta personas, ideas y culturas mediante soluciones lingüísticas especializadas.",
-  "missionTitle": "Nuestra misión",
-  "mission": "Facilitar la comunicación entre idiomas con precisión, sensibilidad cultural y compromiso con la calidad.",
-  "visionTitle": "Nuestra visión",
-  "vision": "Ser un referente en soluciones lingüísticas que conectan personas y organizaciones en todo el mundo.",
-  "valuesTitle": "Nuestros valores",
-  "values": "Calidad, confidencialidad, transparencia, respeto cultural, innovación y compromiso con nuestros clientes."
-},
-
-
-"terms": {
-  "title": "Términos de Servicio",
-  "intro": "Información preliminar sobre el uso de los servicios de GoodSpot.",
-  "servicesTitle": "1. Servicios",
-  "servicesDescription": "GoodSpot ofrece servicios lingüísticos, incluyendo traducción, revisión, localización y soluciones audiovisuales.",
-  "quotesTitle": "2. Presupuestos",
-  "quotesDescription": "Las solicitudes de presupuesto se evalúan individualmente según el alcance, la complejidad y los plazos.",
-  "filesTitle": "3. Archivos enviados",
-  "filesDescription": "Los archivos enviados se utilizan para evaluar solicitudes y prestar los servicios contratados según las condiciones aplicables.",
-  "privacyTitle": "4. Privacidad",
-  "privacyDescription": "El tratamiento de datos personales deberá cumplir con la Política de Privacidad de GoodSpot y la legislación aplicable."
-},
-
-"services": {
-  "label": "Our Services",
-  "title": "Language solutions for a connected world.",
-  "description": "Accurate, culturally aware and industry-focused language services for global organizations.",
-  "learnMore": "Learn more",
-  "translation": {
-    "title": "Translation",
-    "subtitle": "Technical · Academic · Legal · Corporate",
-    "description": "Accurate, context-aware translations that respect terminology, intent and target audience."
+  "hero": {
+    "title": "Precisión entre idiomas. Contexto más allá de las fronteras.",
+    "subtitle": "Traducción técnica, revisión, localización y servicios lingüísticos audiovisuales en español, portugués e inglés.",
+    "cta": "Solicitar presupuesto",
+    "learn": "Explorar servicios"
   },
-  "revision": {
-    "title": "Revision & Localization",
-    "subtitle": "Clarity · Consistency · Cultural Fit",
-    "description": "Refinement and localization to ensure natural, precise and effective communication."
+
+	"privacy": {
+		"title": "Política de Privacidad",
+		"intro": "GoodSpot valora la privacidad y la seguridad de la información compartida por sus clientes y visitantes. Esta Política de Privacidad explica de forma transparente cómo recopilamos, utilizamos y protegemos los datos personales recibidos a través de nuestro sitio web y nuestros canales de atención.",
+		"sections": {
+			"controller": {
+				"title": "Responsable del tratamiento de datos",
+				"content": "GoodSpot es una marca de servicios lingüísticos administrada por LUCAS FAUSTINO PEREZ Y JIMENEZ LTDA., inscrita en el registro brasileño CNPJ con el n.º 54.890.126/0001-08.\n\nPara consultas relacionadas con la privacidad y la protección de datos, ponemos a disposición el siguiente canal de contacto:\n\ncontact@mtwgoodspot.com"
+			},
+			"collectedData": {
+				"title": "Información recopilada",
+				"content": "Podemos recopilar información proporcionada voluntariamente por los usuarios, incluida, entre otras:\n\n• Nombre e información de contacto;\n• Datos necesarios para la elaboración de presupuestos;\n• Mensajes e información sobre los servicios solicitados;\n• Documentos y archivos enviados para la evaluación o ejecución de proyectos.\n\nTambién podrán tratarse datos técnicos necesarios para el funcionamiento y la seguridad del sitio web, según los recursos efectivamente utilizados."
+			},
+			"purposes": {
+				"title": "Finalidades del tratamiento",
+				"content": "La información recibida se utiliza para atender solicitudes, elaborar propuestas comerciales, prestar los servicios contratados y mantener la comunicación con nuestros clientes.\n\nEl tratamiento de los datos respetará las finalidades informadas y las bases legales aplicables, incluidas las medidas previas a la contratación, la ejecución de contratos y el cumplimiento de obligaciones legales."
+			},
+			"security": {
+				"title": "Confidencialidad y seguridad",
+				"content": "GoodSpot reconoce la importancia de mantener la confidencialidad de los documentos y de la información recibida.\n\nAdoptamos medidas de seguridad adecuadas a la naturaleza de los datos tratados, con el objetivo de prevenir accesos no autorizados, pérdidas y usos indebidos.\n\nLos materiales recibidos se destinan a la evaluación y prestación de los servicios solicitados, respetando las condiciones acordadas con el cliente."
+			},
+			"sharing": {
+				"title": "Intercambio de información",
+				"content": "La información podrá compartirse con profesionales involucrados en los proyectos y proveedores de servicios tecnológicos cuando sea necesario para la prestación de los servicios o el funcionamiento de la empresa.\n\nDicho intercambio deberá respetar los principios de necesidad, confidencialidad y protección de datos.\n\nNo comercializamos los datos personales de nuestros clientes."
+			},
+			"retention": {
+				"title": "Almacenamiento y conservación",
+				"content": "La información se conservará durante el período necesario para cumplir las finalidades para las que fue recopilada.\n\nCuando deje de ser necesaria, será eliminada o anonimizada, salvo en los casos en que su conservación esté permitida o exigida por la legislación."
+			},
+			"rights": {
+				"title": "Derechos de los titulares de los datos",
+				"content": "De conformidad con la Ley General de Protección de Datos Personales de Brasil (LGPD), los titulares podrán solicitar, cuando corresponda:\n\n• Confirmación del tratamiento y acceso a sus datos personales;\n• Corrección de información incompleta o incorrecta;\n• Eliminación, anonimización o bloqueo de datos en los supuestos previstos por la ley;\n• Información sobre el intercambio de datos y otros derechos reconocidos por la legislación.\n\nLas solicitudes podrán enviarse a contact@mtwgoodspot.com."
+			},
+			"technologies": {
+				"title": "Tecnologías y servicios del sitio web",
+				"content": "El sitio web podrá utilizar recursos técnicos y servicios de terceros necesarios para su funcionamiento."
+			},
+			"updates": {
+				"title": "Actualizaciones de esta política",
+				"content": "Esta Política de Privacidad podrá actualizarse para reflejar cambios en nuestros servicios, en las tecnologías utilizadas o en la legislación aplicable."
+			}
+		},
+		"closing": "Respeto, confianza y responsabilidad en cada comunicación."
+	},
+
+  "about": {
+    "title": "Quiénes somos",
+    "description": "Precisión y comprensión sin fronteras.",
+    "essenceTitle": "Nuestra esencia",
+    "essenceIntro": "Creemos que traducir es mucho más que sustituir palabras entre idiomas.",
+    "essenceDescription": "Cada mensaje transmite intenciones, conocimientos y particularidades culturales que deben comprenderse y preservarse. Por eso, combinamos competencia lingüística, precisión técnica y sensibilidad cultural para tender puentes entre personas, organizaciones y mercados.",
+    "essenceClosing": "En GoodSpot, las palabras son nuestro instrumento. La comprensión es nuestro propósito.",
+    "missionTitle": "Misión",
+    "mission": "Facilitar la comunicación entre idiomas y culturas mediante soluciones lingüísticas especializadas, preservando la precisión, la intención y la identidad de cada mensaje.",
+    "missionContinuation": "Actuar con responsabilidad, transparencia y compromiso con la calidad, contribuyendo a que nuestros clientes alcancen sus objetivos más allá de las fronteras lingüísticas.",
+    "visionTitle": "Visión",
+    "vision": "Consolidar GoodSpot como un referente de confianza en servicios lingüísticos especializados, reconocido por la calidad de su trabajo, la valoración de sus profesionales y su capacidad para integrar el conocimiento humano y la innovación tecnológica.",
+    "visionContinuation": "Crecer de manera responsable, estableciendo relaciones duraderas y contribuyendo a un mercado de la traducción más justo, accesible y profesional.",
+    "valuesTitle": "Nuestros valores",
+    "values": {
+      "excellence": {
+        "title": "Excelencia",
+        "description": "Buscamos la calidad en cada etapa del trabajo, valorando la precisión terminológica, la coherencia textual y la adecuación cultural. Entendemos la excelencia como un compromiso continuo con el perfeccionamiento profesional."
+      },
+      "integrity": {
+        "title": "Integridad",
+        "description": "Conducimos nuestras relaciones con honestidad, ética y transparencia. Respetamos la confidencialidad de la información recibida y asumimos la responsabilidad de los compromisos establecidos."
+      },
+      "innovation": {
+        "title": "Innovación",
+        "description": "Seguimos la evolución de las tecnologías y metodologías del sector lingüístico, incorporando herramientas que contribuyan a la calidad y la eficiencia de los servicios, sin descuidar el criterio humano ni la responsabilidad profesional."
+      },
+      "fairness": {
+        "title": "Justicia y equidad",
+        "description": "Defendemos relaciones comerciales equilibradas, precios transparentes y una remuneración justa para los profesionales involucrados. Creemos que la sostenibilidad de nuestro sector depende del respeto mutuo y de la valoración del trabajo especializado."
+      },
+      "diversity": {
+        "title": "Diversidad e inclusión",
+        "description": "Reconocemos la diversidad lingüística y cultural como una riqueza fundamental. Respetamos las distintas identidades, perspectivas y formas de expresión, promoviendo una comunicación inclusiva y culturalmente consciente."
+      },
+      "client": {
+        "title": "Compromiso con el cliente",
+        "description": "Procuramos comprender las necesidades, expectativas y particularidades de cada proyecto. Priorizamos la comunicación clara, la atención responsable y la construcción de relaciones basadas en la confianza."
+      },
+      "sustainability": {
+        "title": "Sostenibilidad",
+        "description": "Buscamos desarrollar nuestras actividades de manera responsable, utilizando los recursos de forma consciente, valorando las relaciones profesionales duraderas y considerando el impacto de nuestras decisiones en la sociedad y las generaciones futuras."
+      }
+    }
   },
-  "audiovisual": {
-    "title": "Audiovisual",
-    "subtitle": "Subtitling · Transcription · Accessibility",
-    "description": "Subtitling and transcription with timing, readability and platform requirements in mind."
+
+	"terms": {
+		"title": "Términos de Servicio",
+		"intro": "Estos Términos de Servicio establecen las condiciones generales de uso del sitio web y de solicitud y contratación de los servicios ofrecidos por GoodSpot.\n\nNuestro objetivo es establecer una relación profesional transparente, basada en el respeto mutuo y en una definición clara de las responsabilidades de cada parte.",
+		"sections": {
+			"services": {
+				"title": "Servicios ofrecidos",
+				"content": "GoodSpot ofrece soluciones lingüísticas especializadas, que incluyen traducción, revisión, redacción, localización y servicios audiovisuales.\n\nLa disponibilidad, el alcance y las condiciones de prestación de cada servicio se definirán según las características y necesidades del proyecto."
+			},
+			"quotes": {
+				"title": "Solicitud de presupuesto",
+				"content": "Las personas interesadas podrán solicitar presupuestos a través de los canales de contacto disponibles en el sitio web o por correo electrónico.\n\nCada solicitud será evaluada teniendo en cuenta factores como el idioma, el área de especialización, el volumen, el formato y el plazo de entrega.\n\nEl envío de una solicitud no implica una contratación automática ni garantiza la disponibilidad inmediata del servicio."
+			},
+			"contracts": {
+				"title": "Contratación y condiciones comerciales",
+				"content": "La contratación se formalizará mediante la aceptación de las condiciones presentadas en la propuesta comercial o en un contrato específico.\n\nLos precios, las formas de pago, los plazos y las entregas se definirán antes del inicio de los trabajos.\n\nLas condiciones particulares acordadas entre las partes prevalecerán sobre las disposiciones generales de estos Términos, respetando la legislación aplicable."
+			},
+			"clientResponsibilities": {
+				"title": "Responsabilidades del cliente",
+				"content": "El cliente deberá proporcionar los materiales y la información necesarios para la prestación de los servicios, respetando los plazos y las condiciones acordadas.\n\nTambién será responsable de garantizar que posee los derechos o las autorizaciones necesarias para enviar los contenidos y solicitar su procesamiento.\n\nLos cambios significativos en el material original, el alcance o las instrucciones podrán requerir una revisión de los precios y plazos inicialmente establecidos."
+			},
+			"quality": {
+				"title": "Calidad y entrega",
+				"content": "GoodSpot se compromete a prestar los servicios contratados con diligencia, competencia técnica y respeto por las especificaciones acordadas.\n\nLos proyectos se desarrollarán teniendo en cuenta las características lingüísticas, terminológicas y culturales del contenido.\n\nLos plazos, los formatos de entrega y las posibles revisiones se establecerán en la propuesta comercial."
+			},
+			"confidentiality": {
+				"title": "Confidencialidad",
+				"content": "La información y los documentos recibidos serán tratados con discreción y responsabilidad, respetando su carácter confidencial.\n\nEl acceso estará limitado a las necesidades de evaluación, ejecución y administración de los servicios, de acuerdo con las condiciones de confidencialidad acordadas.\n\nLa divulgación pública de contenidos o información de los clientes dependerá de una autorización o de otra justificación legal aplicable."
+			},
+			"intellectualProperty": {
+				"title": "Propiedad intelectual",
+				"content": "Los derechos sobre los materiales originales permanecen en poder de sus respectivos titulares.\n\nEl uso y los derechos relacionados con los materiales producidos por GoodSpot se regirán por las condiciones establecidas en la contratación y por la legislación aplicable.\n\nEl envío de documentos para solicitar un presupuesto no constituye una transferencia de derechos de propiedad intelectual."
+			},
+			"changes": {
+				"title": "Modificaciones y cancelaciones",
+				"content": "Las solicitudes de modificación o cancelación se evaluarán según la etapa de ejecución del proyecto y las condiciones acordadas entre las partes.\n\nLos posibles costos, reembolsos y ajustes se regirán por la propuesta comercial y los derechos garantizados por la legislación aplicable."
+			},
+			"liability": {
+				"title": "Responsabilidades y limitaciones",
+				"content": "GoodSpot será responsable de prestar los servicios dentro del alcance contratado, respetando los estándares profesionales y las obligaciones legales aplicables.\n\nLas condiciones específicas de uso de los materiales entregados y los posibles requisitos técnicos o institucionales deberán comunicarse y acordarse previamente.\n\nEstos Términos respetan los derechos y las responsabilidades establecidos por la legislación aplicable."
+			},
+			"general": {
+				"title": "Disposiciones generales",
+				"content": "Estos Términos podrán actualizarse para reflejar cambios en los servicios o en las condiciones de funcionamiento de la empresa.\n\nLos contratos ya formalizados seguirán sujetos a las condiciones acordadas, salvo las modificaciones aceptadas por las partes o previstas por la ley.\n\nSi tiene alguna pregunta, puede ponerse en contacto con nosotros a través del correo electrónico contact@mtwgoodspot.com."
+			}
+		},
+		"closing": "Compromiso en cada etapa."
+	},
+	"services": {
+		"label": "Nuestros servicios",
+		"title": "Soluciones lingüísticas para un mundo conectado.",
+		"description": "Servicios lingüísticos precisos, adaptados a diferentes culturas y especializados en diversos sectores para organizaciones globales.",
+		"learnMore": "Más información",
+		"translation": {
+			"title": "Traducción",
+			"subtitle": "Técnica · Académica · Jurídica · Corporativa",
+			"description": "Traducciones precisas y adaptadas al contexto, que respetan la terminología, la intención y el público destinatario."
+		},
+		"revision": {
+			"title": "Revisión y localización",
+			"subtitle": "Claridad · Coherencia · Adecuación cultural",
+			"description": "Revisión y adaptación de contenidos para garantizar una comunicación natural, precisa y eficaz."
+		},
+		"audiovisual": {
+			"title": "Servicios audiovisuales",
+			"subtitle": "Subtitulado · Transcripción · Accesibilidad",
+			"description": "Subtitulado y transcripción que tienen en cuenta la sincronización, la legibilidad y los requisitos de cada plataforma."
+		},
+		"tags": {
+			"manuals": "Manuales y procedimientos",
+			"academic": "Académico",
+			"contracts": "Contratos",
+			"reports": "Informes",
+			"proofreading": "Corrección de textos",
+			"terminology": "Terminología",
+			"localization": "Localización",
+			"qa": "Control de calidad",
+			"subtitles": "SRT / VTT",
+			"transcription": "Transcripción",
+			"burnedIn": "Subtítulos incrustados",
+			"accessibility": "Accesibilidad"
+		}
+	},
+  "languages": {
+    "label": "Idiomas de trabajo",
+    "title": "Conectando mercados. Acercando personas.",
+    "description": "Trabajamos con inglés, portugués y español para ayudarte a comunicarte con confianza en mercados globales.",
+    "en": "Inglés",
+    "pt": "Portugués",
+    "es": "Español",
+    "footer": "Comunicación sin fronteras"
   },
-  "tags": {
-    "manuals": "Manuals & SOPs",
-    "academic": "Academic",
-    "contracts": "Contracts",
-    "reports": "Reports",
-    "proofreading": "Proofreading",
-    "terminology": "Terminology",
-    "localization": "Localization",
-    "qa": "QA",
-    "subtitles": "SRT / VTT",
-    "transcription": "Transcription",
-    "burnedIn": "Burned-in",
-    "accessibility": "Accessibility"
+  "quote": {
+    "label": "Comienza ahora",
+    "title": "Solicita un presupuesto personalizado.",
+    "subtitle": "Cuéntanos sobre tu proyecto y nuestro equipo preparará una propuesta adaptada a tus necesidades.",
+    "formTitle": "Detalles del proyecto",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "company": "Empresa",
+    "languagePair": "Par de idiomas",
+    "service": "Tipo de servicio",
+    "deadline": "Fecha límite",
+    "description": "Descripción del proyecto",
+    "select": "Selecciona una opción",
+    "translation": "Traducción",
+    "revision": "Revisión y localización",
+    "audiovisual": "Audiovisual",
+    "upload": "Arrastra archivos aquí o haz clic para seleccionarlos",
+    "submit": "Solicitar presupuesto",
+    "sending": "Enviando...",
+    "invalidField": "Revisa este campo.",
+    "invalidFiles": "Archivos no válidos. Comprueba el formato, cantidad y tamaño.",
+    "captchaRequired": "Completa la verificación de seguridad.",
+    "success": "Solicitud recibida correctamente.",
+    "error": "No se pudo enviar. Inténtalo de nuevo.",
+    "fastTitle": "Respuesta rápida",
+    "fastText": "Recibe una propuesta para tu proyecto.",
+    "tailoredTitle": "Soluciones personalizadas",
+    "tailoredText": "Servicios adaptados a tus necesidades.",
+    "secureTitle": "Confidencialidad",
+    "secureText": "Tratamos tus documentos con cuidado y seguridad.",
+    "confirmationTitle": "¡Solicitud enviada correctamente!",
+    "confirmationDescription": "Hemos recibido tu solicitud de presupuesto. Nuestro equipo revisará la información y se pondrá en contacto contigo por correo electrónico.",
+    "referenceNumber": "Número de referencia",
+    "newRequest": "Enviar otra solicitud",
+    "attachedFiles": "Archivos adjuntos",
+    "removeFile": "Eliminar archivo",
+    "maxFiles": "Puedes adjuntar un máximo de 3 archivos.",
+    "duplicateFile": "Este archivo ya está adjunto.",
+    "invalidAttachmentContent": "Uno de los archivos adjuntos no corresponde al formato indicado. Revisa los archivos e inténtalo de nuevo.",
+    "invalidAttachmentType": "Archivo no válido. Utiliza PDF, DOCX o TXT, de hasta 10 MB por archivo.",
+    "invalidAttachments": "Puedes adjuntar un máximo de 3 archivos válidos.",
+    "invalidCaptcha": "La verificación de seguridad ha fallado. Completa el CAPTCHA e inténtalo de nuevo.",
+    "requestConflict": "Esta solicitud ya se ha enviado o contiene información diferente. Revisa los datos antes de volver a intentarlo.",
+    "requestTooLarge": "El tamaño total de la solicitud supera el límite de 32 MB. Reduce los archivos adjuntos e inténtalo de nuevo.",
+    "rateLimitExceeded": "Demasiados intentos de envío. Espera {seconds} segundos e inténtalo de nuevo."
   }
-},
-
-"languages": {
-  "label": "Idiomas de trabajo",
-  "title": "Conectando mercados. Acercando personas.",
-  "description": "Trabajamos con inglés, portugués y español para ayudarte a comunicarte con confianza en mercados globales.",
-  "en": "Inglés",
-  "pt": "Portugués",
-  "es": "Español",
-  "footer": "Comunicación sin fronteras"
-},
-"quote": {
-  "label": "Comienza ahora",
-  "title": "Solicita un presupuesto personalizado.",
-  "subtitle": "Cuéntanos sobre tu proyecto y nuestro equipo preparará una propuesta adaptada a tus necesidades.",
-  "formTitle": "Detalles del proyecto",
-  "name": "Nombre",
-  "email": "Correo electrónico",
-  "company": "Empresa",
-  "languagePair": "Par de idiomas",
-  "service": "Tipo de servicio",
-  "deadline": "Fecha límite",
-  "description": "Descripción del proyecto",
-  "select": "Selecciona una opción",
-  "translation": "Traducción",
-  "revision": "Revisión y localización",
-  "audiovisual": "Audiovisual",
-  "upload": "Arrastra archivos aquí o haz clic para seleccionarlos",
-  "submit": "Solicitar presupuesto",
-  "sending": "Enviando...",
-  "invalidField": "Revisa este campo.",
-  "invalidFiles": "Archivos no válidos. Comprueba el formato, cantidad y tamaño.",
-  "captchaRequired": "Completa la verificación de seguridad.",
-  "success": "Solicitud recibida correctamente.",
-  "error": "No se pudo enviar. Inténtalo de nuevo.",
-  "fastTitle": "Respuesta rápida",
-  "fastText": "Recibe una propuesta para tu proyecto.",
-  "tailoredTitle": "Soluciones personalizadas",
-  "tailoredText": "Servicios adaptados a tus necesidades.",
-  "secureTitle": "Confidencialidad",
-  "secureText": "Tratamos tus documentos con cuidado y seguridad.",
-  "confirmationTitle": "¡Solicitud enviada correctamente!",
-	"confirmationDescription": "Hemos recibido tu solicitud de presupuesto. Nuestro equipo revisará la información y se pondrá en contacto contigo por correo electrónico.",
-	"referenceNumber": "Número de referencia",
-	"newRequest": "Enviar otra solicitud",
-	"attachedFiles": "Archivos adjuntos",
-	"removeFile": "Eliminar archivo",
-	"maxFiles": "Puedes adjuntar un máximo de 3 archivos.",
-	"duplicateFile": "Este archivo ya está adjunto.",
-	"invalidAttachmentContent": "Uno de los archivos adjuntos no corresponde al formato indicado. Revisa los archivos e inténtalo de nuevo.",
-	"invalidAttachmentType": "Archivo no válido. Utiliza PDF, DOCX o TXT, de hasta 10 MB por archivo.",
-	"invalidAttachments": "Puedes adjuntar un máximo de 3 archivos válidos.",
-	"invalidCaptcha": "La verificación de seguridad ha fallado. Completa el CAPTCHA e inténtalo de nuevo.",
-	"requestConflict": "Esta solicitud ya se ha enviado o contiene información diferente. Revisa los datos antes de volver a intentarlo.",
-	"requestTooLarge": "El tamaño total de la solicitud supera el límite de 32 MB. Reduce los archivos adjuntos e inténtalo de nuevo."
-}
-
-
-
-
 }

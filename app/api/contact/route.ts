@@ -148,6 +148,8 @@ export async function POST(request: Request) {
 			);
 		}
 
+		const rawFiles = formData.getAll("files");
+
 		// Verificar o erro detalhado na API		
 		// if (!data.success) {
 		// 	console.error(
@@ -167,7 +169,14 @@ export async function POST(request: Request) {
 		// 	);
 		// }
 
-		const rawFiles = formData.getAll("files");
+
+		// PARA TESTAR O  LIMITE DE ACESSOS  (VIA POST INCLUIR x-test-rate-limit: trueno hearder)
+		// if (
+		// 	process.env.NODE_ENV === "development" &&
+		// 	request.headers.get("x-test-rate-limit") === "true"
+		// ) {
+		// 	return rateLimitResponse(60);
+		// }
 
 		if (
 			rawFiles.length > MAX_FILES ||
@@ -461,4 +470,21 @@ export async function POST(request: Request) {
 			{ status: 500 }
 		);
 	}
+}
+
+
+function rateLimitResponse(retryAfterSeconds = 60) {
+	return NextResponse.json(
+		{
+			error: "RATE_LIMIT_EXCEEDED",
+			retryAfter: retryAfterSeconds
+		},
+		{
+			status: 429,
+			headers: {
+				"Retry-After": String(retryAfterSeconds),
+				"Cache-Control": "no-store"
+			}
+		}
+	);
 }

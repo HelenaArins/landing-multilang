@@ -1,56 +1,108 @@
 
-import Header from "@/components/Header";
-import { getTranslations } from "next-intl/server";
+	import Header from "@/components/Header";
+	import { getTranslations } from "next-intl/server";
 
-export default async function AboutPage() {
-  const t = await getTranslations("about");
+	const valueKeys = [
+		"excellence",
+		"integrity",
+		"innovation",
+		"fairness",
+		"diversity",
+		"client",
+		"sustainability",
+	] as const;
 
-  const items = [
-    { title: t("missionTitle"), description: t("mission") },
-    { title: t("visionTitle"), description: t("vision") },
-    { title: t("valuesTitle"), description: t("values") },
-  ];
+	export default async function AboutPage() {
+		const t = await getTranslations("about");
 
-  return (
-    <>
-      <Header />
+		return (
+			<>
+				<Header />
 
-      <main className="min-h-screen bg-[#030b15] px-6 py-24 text-white">
-        <div className="mx-auto max-w-6xl">
+				<main className="min-h-screen bg-[#061b30] px-6 py-20 text-white">
+					<div className="mx-auto max-w-6xl">
+						<header className="mb-16 text-center">
+							<p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-sky-400">
+								GoodSpot | More Than Words
+							</p>
 
-          <div className="mb-16 text-center">
-            <span className="text-sm uppercase tracking-[0.3em] text-sky-300">
-              GOODSPOT — MORE THAN WORDS
-            </span>
+							<h1 className="text-4xl font-bold md:text-5xl">
+								{t("title")}
+							</h1>
 
-            <h1 className="mt-5 text-5xl font-bold">
-              {t("title")}
-            </h1>
+							<p className="mt-5 text-xl text-sky-200">
+								{t("description")}
+							</p>
+						</header>
 
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-300">
-              {t("description")}
-            </p>
-          </div>
+						<section className="mb-16 rounded-2xl border border-sky-800 bg-[#0b2945] p-8 md:p-12">
+							<h2 className="mb-6 text-3xl font-semibold">
+								{t("essenceTitle")}
+							</h2>
 
-          <div className="grid gap-6 md:grid-cols-3">
-            {items.map((item) => (
-              <article
-                key={item.title}
-                className="rounded-2xl border border-sky-900/70 bg-[#0b2035] p-8 shadow-xl"
-              >
-                <h2 className="mb-5 text-2xl font-semibold text-sky-300">
-                  {item.title}
-                </h2>
+							<div className="space-y-5 leading-8 text-slate-200">
+								<p>{t("essenceIntro")}</p>
+								<p>{t("essenceDescription")}</p>
+								<p className="font-semibold text-sky-300">
+									{t("essenceClosing")}
+								</p>
+							</div>
+						</section>
 
-                <p className="leading-relaxed text-slate-300">
-                  {item.description}
-                </p>
-              </article>
-            ))}
-          </div>
+						<div className="mb-20 grid gap-6 md:grid-cols-2">
+							<section className="rounded-2xl border border-sky-800 bg-[#0b2945] p-8">
+								<h2 className="mb-5 text-2xl font-semibold text-sky-300">
+									{t("missionTitle")}
+								</h2>
 
-        </div>
-      </main>
-    </>
-  );
-}
+								<p className="mb-4 leading-7 text-slate-200">
+									{t("mission")}
+								</p>
+
+								<p className="leading-7 text-slate-200">
+									{t("missionContinuation")}
+								</p>
+							</section>
+
+							<section className="rounded-2xl border border-sky-800 bg-[#0b2945] p-8">
+								<h2 className="mb-5 text-2xl font-semibold text-sky-300">
+									{t("visionTitle")}
+								</h2>
+
+								<p className="mb-4 leading-7 text-slate-200">
+									{t("vision")}
+								</p>
+
+								<p className="leading-7 text-slate-200">
+									{t("visionContinuation")}
+								</p>
+							</section>
+						</div>
+
+						<section>
+							<h2 className="mb-10 text-center text-3xl font-bold">
+								{t("valuesTitle")}
+							</h2>
+
+							<div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+								{valueKeys.map((key) => (
+									<article
+										key={key}
+										className="rounded-2xl border border-sky-800 bg-[#0b2945] p-7"
+									>
+										<h3 className="mb-4 text-xl font-semibold text-sky-300">
+											{t(`values.${key}.title`)}
+										</h3>
+
+										<p className="leading-7 text-slate-200">
+											{t(`values.${key}.description`)}
+										</p>
+									</article>
+								))}
+							</div>
+						</section>
+					</div>
+				</main>
+			</>
+		);
+	}

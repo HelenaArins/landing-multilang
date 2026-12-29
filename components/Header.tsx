@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
-
+import Image from "next/image";
 
 const translations = {
   pt: {
@@ -62,36 +62,38 @@ export default function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-5 lg:px-12">
 
         {/* Logo */}
-        <Link href={`/${locale}`} className="shrink-0">
-          <div className="text-2xl font-extrabold tracking-wide text-sky-200">
-            ✦ GOODSPOT
-          </div>
-          <div className="text-[10px] tracking-[0.35em] text-slate-400">
-            MORE THAN WORDS
-          </div>
+        <Link href={`/${locale}`} className="flex shrink-0 items-center">
+          <Image
+            src="/goodspot-logo.png"
+            alt="GoodSpot | More Than Words"
+            width={1000}
+            height={700}
+            priority
+            className="h-auto w-[230px] object-contain sm:w-[390px] lg:w-[500px]"
+          />
         </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden items-center gap-5 text-sm lg:flex">
-        <Link href={`/${locale}#services`} className="hover:text-sky-300">
+          <Link href={`/${locale}#services`} className="hover:text-sky-300">
             {t.services}
-        </Link>
+          </Link>
 
-        <Link href={`/${locale}/about`} className="hover:text-sky-300">
+          <Link href={`/${locale}/about`} className="hover:text-sky-300">
             {t.whoWeAre}
-        </Link>
+          </Link>
 
-        <Link href={`/${locale}#testimonials`} className="hover:text-sky-300">
+          <Link href={`/${locale}#testimonials`} className="hover:text-sky-300">
             {t.testimonials}
-        </Link>
+          </Link>
 
-        <Link href={`/${locale}#contact`} className="hover:text-sky-300">
+          <Link href={`/${locale}#contact`} className="hover:text-sky-300">
             {t.contact}
-        </Link>
+          </Link>
 
-        <Link href={`/${locale}/terms`} className="hover:text-sky-300">
+          <Link href={`/${locale}/terms`} className="hover:text-sky-300">
             {t.terms}
-        </Link>
+          </Link>
         </nav>
 
 
@@ -141,15 +143,15 @@ export default function Header() {
           <Link href={`/${locale}#services`} onClick={() => setMenuOpen(false)}>
             {t.services}
           </Link>
-          <Link  href={`/${locale}/about`} onClick={() => setMenuOpen(false)}>
+          <Link href={`/${locale}/about`} onClick={() => setMenuOpen(false)}>
             {t.whoWeAre}
           </Link>
           <Link
             href={`/${locale}/terms`}
             onClick={() => setMenuOpen(false)}
-            >
+          >
             {t.terms}
-            </Link>
+          </Link>
           <Link href={`/${locale}#testimonials`} onClick={() => setMenuOpen(false)}>
             {t.testimonials}
           </Link>
